@@ -1,0 +1,130 @@
+
+{
+  "personal": {
+    "name": "Phúc",
+    "fullName": "Lê Trọng Phúc",
+    "title": "Aspiring Full-Stack Developer",
+    "introduction": "I'm a Computer Science / Software Engineering student at Ho Chi Minh University of Technology, aspiring to become a Full-Stack Developer.",
+    "summary": "I'm focused on building practical software projects and strengthening my skills in frontend, backend, databases, and software engineering.",
+    "location": "Ho Chi Minh City, Vietnam",
+    "email": "ltrongphuc06@gmail.com"
+  },
+
+  "education": {
+    "university": "Ho Chi Minh University of Technology",
+    "major": "Computer Science - Software Engineering"
+  },
+
+  "about": [
+    "Building projects with React, Node.js, Express, PostgreSQL, and REST APIs.",
+    "Using Docker and GitHub for development and project management.",
+    "Practicing Data Structures and Algorithms with C++.",
+    "Interested in AI and solving real-life problems through software."
+  ],
+
+  "skills": {
+    "languages": [
+      "C++",
+      "JavaScript",
+      "Python"
+    ],
+    "frontend": [
+      "React",
+      "HTML5",
+      "CSS3"
+    ],
+    "backend": [
+      "Node.js",
+      "Express",
+      "REST APIs"
+    ],
+    "database": [
+      "PostgreSQL",
+      "SQLite"
+    ],
+    "tools": [
+      "Git",
+      "GitHub",
+      "Docker",
+      "VS Code"
+    ]
+  },
+
+  "achievements": [
+    {
+      "name": "LeetCode 100 Days Badge",
+      "description": "Completed the 100-day LeetCode activity milestone.",
+      "image": "/assets/100_leet.png"
+    }
+  ],
+
+  "competitiveProgramming": {
+    "platform": "LeetCode",
+    "username": "PhucLe2006",
+    "profileUrl": "https://leetcode.com/PhucLe2006",
+    "focus": [
+      "Problem Solving",
+      "Algorithms",
+      "Data Structures"
+    ],
+    "statsImage": "https://leetcard.jacoblin.cool/PhucLe2006"
+  },
+
+  "projects": [
+    {
+      "id": "integrated-english-platform",
+      "name": "Integrated English Learning Platform",
+      "category": "Full-Stack Web Application",
+      "description": "A full-stack learning platform designed for English and IELTS learners.",
+      "technologies": [
+        "React",
+        "Node.js",
+        "Express",
+        "PostgreSQL"
+      ],
+      "features": [
+        "Course management",
+        "User authentication",
+        "Learning progress tracking",
+        "Quizzes",
+        "Personalized recommendations"
+      ]
+    },
+    {
+      "id": "pomodoro-desktop",
+      "name": "Pomodoro Desktop App",
+      "category": "Desktop Application",
+      "description": "A desktop productivity application built with React and Electron during my React learning journey.",
+      "technologies": [
+        "React",
+        "Electron",
+        "Vite"
+      ],
+      "features": [
+        "Pomodoro timer",
+        "Work and break cycles",
+        "Desktop application packaging"
+      ]
+    },
+    {
+      "id": "leetcode-solutions",
+      "name": "LeetCode Solutions",
+      "category": "Algorithm Practice",
+      "description": "A collection of solutions for algorithm and data structure problems.",
+      "technologies": [
+        "C++"
+      ],
+      "links": {
+        "leetcode": "https://leetcode.com/PhucLe2006"
+      }
+    }
+  ],
+
+  "socials": {
+    "github": "https://github.com/Trong-Phuc2006",
+    "linkedin": "https://www.linkedin.com/in/phucle2006",
+    "facebook": "https://www.facebook.com/phuc.le.106729/?locale=vi_VN"
+  },
+
+  "funFact": "I enjoy turning ideas into working software — from small experiments to full-stack applications."
+}

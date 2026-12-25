@@ -1,0 +1,23 @@
+:root {
+  font-family: 'DM Sans', Arial, sans-serif;
+  --paper: #fffefa;
+  --cream: #f4f2ed;
+  --peach: #d8a486;
+  --orange: #c66f4d;
+  --ink: #252620;
+  --muted: #77746d;
+  --line: #e8e5de;
+  --serif: 'Playfair Display', Georgia, serif;
+  color: var(--ink);
+  background: var(--paper);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; }
+button, a { font: inherit; }
+::selection { background: #f0c7b3; color: var(--ink); }
